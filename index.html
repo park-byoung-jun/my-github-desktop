@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>90년대의 유명했던 자동차</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h1 class="retro-title">90년대의 유명했던 자동차</h1>
+            <div class="neon-line"></div>
+        </div>
+    </header>
+
+    <main>
+        <div class="container">
+            <section class="intro">
+                <p class="retro-text">1990년대는 자동차 산업의 황금기였습니다. 혁신적인 기술과 독특한 디자인이 만나 전설적인 차량들이 탄생했습니다.</p>
+            </section>
+
+            <section class="cars-grid">
+                <article class="car-card" data-car="supra" data-image="https://images.unsplash.com/photo-1552519507-da3b142c6e3d?w=1200&h=800&fit=crop&q=80&auto=format">
+                    <div class="car-header">
+                        <h2>토요타 수프라 MK4</h2>
+                        <span class="year">1993-2002</span>
+                    </div>
+                    <div class="car-info">
+                        <p><strong>엔진:</strong> 3.0L 직렬 6기통 트윈 터보</p>
+                        <p><strong>최고출력:</strong> 320마력</p>
+                        <p><strong>특징:</strong> 2JZ-GTE 엔진으로 유명한 전설적인 스포츠카. 영화 "분노의 질주" 시리즈로 더욱 유명해졌습니다.</p>
+                    </div>
+                </article>
+
+                <article class="car-card" data-car="gtr" data-image="https://source.unsplash.com/1200x800/?nissan+skyline+gtr+r34">
+                    <div class="car-header">
+                        <h2>닛산 스카이라인 GT-R R34</h2>
+                        <span class="year">1999-2002</span>
+                    </div>
+                    <div class="car-info">
+                        <p><strong>엔진:</strong> 2.6L 직렬 6기통 트윈 터보</p>
+                        <p><strong>최고출력:</strong> 280마력 (공식)</p>
+                        <p><strong>특징:</strong> "고다이자(Godzilla)"라는 별명을 가진 일본의 전설적인 스포츠카. RB26DETT 엔진이 유명합니다.</p>
+                    </div>
+                </article>
+
+                <article class="car-card" data-car="nsx" data-image="https://source.unsplash.com/1200x800/?honda+nsx+1990">
+                    <div class="car-header">
+                        <h2>혼다 NSX</h2>
+                        <span class="year">1990-2005</span>
+                    </div>
+                    <div class="car-info">
+                        <p><strong>엔진:</strong> 3.0L V6</p>
+                        <p><strong>최고출력:</strong> 270마력</p>
+                        <p><strong>특징:</strong> F1 기술이 적용된 미드십 엔진 슈퍼카. 알루미늄 바디와 VTEC 기술로 유명합니다.</p>
+                    </div>
+                </article>
+
+                <article class="car-card" data-car="rx7" data-image="https://source.unsplash.com/1200x800/?mazda+rx7+fd">
+                    <div class="car-header">
+                        <h2>마쓰다 RX-7 FD</h2>
+                        <span class="year">1992-2002</span>
+                    </div>
+                    <div class="car-info">
+                        <p><strong>엔진:</strong> 1.3L 로터리 엔진 트윈 터보</p>
+                        <p><strong>최고출력:</strong> 255마력</p>
+                        <p><strong>특징:</strong> 독특한 로터리 엔진을 탑재한 스포츠카. 부드러운 고회전 특성으로 유명합니다.</p>
+                    </div>
+                </article>
+
+                <article class="car-card" data-car="m3" data-image="https://source.unsplash.com/1200x800/?bmw+m3+e36">
+                    <div class="car-header">
+                        <h2>BMW M3 E36</h2>
+                        <span class="year">1992-1999</span>
+                    </div>
+                    <div class="car-info">
+                        <p><strong>엔진:</strong> 3.0L 직렬 6기통</p>
+                        <p><strong>최고출력:</strong> 240마력</p>
+                        <p><strong>특징:</strong> 독일의 정밀함과 스포티함을 결합한 세단형 스포츠카. 트랙 데이의 아이콘입니다.</p>
+                    </div>
+                </article>
+
+                <article class="car-card" data-car="porsche" data-image="https://source.unsplash.com/1200x800/?porsche+911+993">
+                    <div class="car-header">
+                        <h2>포르쉐 911 (993)</h2>
+                        <span class="year">1993-1998</span>
+                    </div>
+                    <div class="car-info">
+                        <p><strong>엔진:</strong> 3.6L 수평대향 6기통</p>
+                        <p><strong>최고출력:</strong> 272마력</p>
+                        <p><strong>특징:</strong> 공랭식 엔진을 마지막으로 사용한 911. 클래식한 디자인과 뛰어난 주행 성능으로 사랑받았습니다.</p>
+                    </div>
+                </article>
+            </section>
+        </div>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p class="retro-footer">&copy; 1990s Retro Car Museum | Made with &lt;3 in the 90s style</p>
+        </div>
+    </footer>
+
+    <!-- 이미지 팝업 모달 -->
+    <div id="imageModal" class="modal">
+        <div class="modal-content">
+            <span class="close-btn">&times;</span>
+            <img id="modalImage" src="" alt="차량 이미지">
+            <h3 id="modalTitle"></h3>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
+
